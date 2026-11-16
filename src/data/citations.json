@@ -1,14 +1,14 @@
 {
-  "updated": "2026-11-09",
+  "updated": "2026-11-16",
   "source": "OpenAlex and Crossref",
   "author": {
-    "citations": 1447,
+    "citations": 1491,
     "hIndex": 19,
     "works": 42
   },
   "papers": {
     "myoferlinisacomponentoflatestagevrnptraffickingvesiclesforenvelopedrnaviruses": {
-      "cites": 3,
+      "cites": 4,
       "doi": "10.1038/s41467-026-69386-0"
     },
     "agedependentexpressionandantiviralactivityofinterferonepsiloninrespiratoryepithe": {
@@ -28,7 +28,7 @@
       "doi": "10.1371/journal.ppat.1012231"
     },
     "therbpomeofinfluenzaavirusmrnarevealsarolefortdp43inviralreplication": {
-      "cites": 17,
+      "cites": 18,
       "doi": "10.1093/nar/gkae291"
     },
     "identifyingindividualpseudouridinesitesacrosstranscriptsfromhiv1infectedcells": {
@@ -36,23 +36,23 @@
       "doi": "10.1007/978-1-0716-3862-0_16"
     },
     "epitranscriptomicregulationofhiv1geneexpressionbym5c": {
-      "cites": 226,
+      "cites": 244,
       "doi": "10.1016/j.chom.2019.07.005"
     },
     "extensiveepitranscriptomicmethylationofaandcresiduesonmurineleukemiavirustranscr": {
-      "cites": 76,
+      "cites": 78,
       "doi": "10.1128/mbio.01209-19"
     },
     "influenzaavirusderivedsirnasincreaseintheabsenceofns1yetfailtoinhibitvirusreplic": {
-      "cites": 34,
+      "cites": 35,
       "doi": "10.1261/rna.066332.118"
     },
     "additionofm6atosv40latemrnasenhancesviralstructuralgeneexpressionandreplication": {
-      "cites": 143,
+      "cites": 148,
       "doi": "10.1371/journal.ppat.1006919"
     },
     "epitranscriptomicenhancementofinfluenzaavirusgeneexpressionandreplication": {
-      "cites": 232,
+      "cites": 242,
       "doi": "10.1016/j.chom.2017.08.004"
     },
     "towardspersonalisedallelespecificcrisprgeneeditingtotreatautosomaldominantdisord": {
