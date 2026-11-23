@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-16",
+  "updated": "2026-11-23",
   "source": "OpenAlex and Crossref",
   "author": {
-    "citations": 1491,
+    "citations": 1540,
     "hIndex": 19,
     "works": 42
   },
@@ -16,7 +16,7 @@
       "doi": "10.1128/jvi.00578-25"
     },
     "influenzaavirusrnalocalisationandtheintercedingtraffickingpathwaysofthehostcell": {
-      "cites": 13,
+      "cites": 14,
       "doi": "10.1371/journal.ppat.1013090"
     },
     "preclinicalscreeningplatformidentifiesazatadinedimaleateasapotentrepurposedthera": {
@@ -28,7 +28,7 @@
       "doi": "10.1371/journal.ppat.1012231"
     },
     "therbpomeofinfluenzaavirusmrnarevealsarolefortdp43inviralreplication": {
-      "cites": 18,
+      "cites": 19,
       "doi": "10.1093/nar/gkae291"
     },
     "identifyingindividualpseudouridinesitesacrosstranscriptsfromhiv1infectedcells": {
@@ -36,27 +36,27 @@
       "doi": "10.1007/978-1-0716-3862-0_16"
     },
     "epitranscriptomicregulationofhiv1geneexpressionbym5c": {
-      "cites": 244,
+      "cites": 253,
       "doi": "10.1016/j.chom.2019.07.005"
     },
     "extensiveepitranscriptomicmethylationofaandcresiduesonmurineleukemiavirustranscr": {
-      "cites": 78,
+      "cites": 81,
       "doi": "10.1128/mbio.01209-19"
     },
     "influenzaavirusderivedsirnasincreaseintheabsenceofns1yetfailtoinhibitvirusreplic": {
-      "cites": 35,
+      "cites": 36,
       "doi": "10.1261/rna.066332.118"
     },
     "additionofm6atosv40latemrnasenhancesviralstructuralgeneexpressionandreplication": {
-      "cites": 148,
+      "cites": 153,
       "doi": "10.1371/journal.ppat.1006919"
     },
     "epitranscriptomicenhancementofinfluenzaavirusgeneexpressionandreplication": {
-      "cites": 242,
+      "cites": 247,
       "doi": "10.1016/j.chom.2017.08.004"
     },
     "towardspersonalisedallelespecificcrisprgeneeditingtotreatautosomaldominantdisord": {
-      "cites": 83,
+      "cites": 86,
       "doi": "10.1038/s41598-017-16279-4"
     },
     "keratin12missensemutationinducestheunfoldedproteinresponseandapoptosisinmeesmann": {
@@ -64,15 +64,15 @@
       "doi": "10.1093/hmg/ddw001"
     },
     "crisprcas9dnacleavageatsnpderivedpamenablesbothinvitroandinvivokrt12mutationspec": {
-      "cites": 125,
+      "cites": 131,
       "doi": "10.1038/gt.2015.82"
     },
     "proteincompositionoftgfbir124candtgfbir555wassociatedaggregatessuggestsmultiplem": {
-      "cites": 38,
+      "cites": 39,
       "doi": "10.1167/iovs.15-16922"
     },
     "sirnasilencingofthemutantkeratin12alleleincorneallimbalepithelialcellsgrownfromp": {
-      "cites": 38,
+      "cites": 39,
       "doi": "10.1167/iovs.13-12957"
     },
     "developmentofallelespecificgenesilencingsirnasfortgfbiarg124cysinlatticecorneald": {
