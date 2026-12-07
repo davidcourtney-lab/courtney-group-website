@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source": "OpenAlex and Crossref",
   "author": {
-    "citations": 1533,
+    "citations": 1543,
     "hIndex": 20,
     "works": 43
   },
@@ -12,7 +12,7 @@
       "doi": "10.1038/s41467-026-69386-0"
     },
     "agedependentexpressionandantiviralactivityofinterferonepsiloninrespiratoryepithe": {
-      "cites": 0,
+      "cites": 1,
       "doi": "10.1128/jvi.00578-25"
     },
     "influenzaavirusrnalocalisationandtheintercedingtraffickingpathwaysofthehostcell": {
@@ -36,7 +36,7 @@
       "doi": "10.1007/978-1-0716-3862-0_16"
     },
     "epitranscriptomicregulationofhiv1geneexpressionbym5c": {
-      "cites": 248,
+      "cites": 249,
       "doi": "10.1016/j.chom.2019.07.005"
     },
     "extensiveepitranscriptomicmethylationofaandcresiduesonmurineleukemiavirustranscr": {
@@ -44,15 +44,15 @@
       "doi": "10.1128/mbio.01209-19"
     },
     "influenzaavirusderivedsirnasincreaseintheabsenceofns1yetfailtoinhibitvirusreplic": {
-      "cites": 36,
+      "cites": 38,
       "doi": "10.1261/rna.066332.118"
     },
     "additionofm6atosv40latemrnasenhancesviralstructuralgeneexpressionandreplication": {
-      "cites": 154,
+      "cites": 155,
       "doi": "10.1371/journal.ppat.1006919"
     },
     "epitranscriptomicenhancementofinfluenzaavirusgeneexpressionandreplication": {
-      "cites": 248,
+      "cites": 250,
       "doi": "10.1016/j.chom.2017.08.004"
     },
     "towardspersonalisedallelespecificcrisprgeneeditingtotreatautosomaldominantdisord": {
@@ -64,7 +64,7 @@
       "doi": "10.1093/hmg/ddw001"
     },
     "crisprcas9dnacleavageatsnpderivedpamenablesbothinvitroandinvivokrt12mutationspec": {
-      "cites": 129,
+      "cites": 130,
       "doi": "10.1038/gt.2015.82"
     },
     "proteincompositionoftgfbir124candtgfbir555wassociatedaggregatessuggestsmultiplem": {
