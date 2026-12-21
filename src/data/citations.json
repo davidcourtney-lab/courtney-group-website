@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "source": "OpenAlex and Crossref",
   "author": {
-    "citations": 1512,
+    "citations": 1519,
     "hIndex": 20,
-    "works": 42
+    "works": 43
   },
   "papers": {
     "myoferlinisacomponentoflatestagevrnptraffickingvesiclesforenvelopedrnaviruses": {
@@ -40,7 +40,7 @@
       "doi": "10.1016/j.chom.2019.07.005"
     },
     "extensiveepitranscriptomicmethylationofaandcresiduesonmurineleukemiavirustranscr": {
-      "cites": 83,
+      "cites": 84,
       "doi": "10.1128/mbio.01209-19"
     },
     "influenzaavirusderivedsirnasincreaseintheabsenceofns1yetfailtoinhibitvirusreplic": {
@@ -52,11 +52,11 @@
       "doi": "10.1371/journal.ppat.1006919"
     },
     "epitranscriptomicenhancementofinfluenzaavirusgeneexpressionandreplication": {
-      "cites": 241,
+      "cites": 242,
       "doi": "10.1016/j.chom.2017.08.004"
     },
     "towardspersonalisedallelespecificcrisprgeneeditingtotreatautosomaldominantdisord": {
-      "cites": 86,
+      "cites": 88,
       "doi": "10.1038/s41598-017-16279-4"
     },
     "keratin12missensemutationinducestheunfoldedproteinresponseandapoptosisinmeesmann": {
@@ -72,7 +72,7 @@
       "doi": "10.1167/iovs.15-16922"
     },
     "sirnasilencingofthemutantkeratin12alleleincorneallimbalepithelialcellsgrownfromp": {
-      "cites": 39,
+      "cites": 40,
       "doi": "10.1167/iovs.13-12957"
     },
     "developmentofallelespecificgenesilencingsirnasfortgfbiarg124cysinlatticecorneald": {
